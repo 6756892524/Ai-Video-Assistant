@@ -7,3 +7,10 @@ __pycache__/
 *.pyc
 #IDE
 .vscode/
+#Audio and Video files
+*.wav
+*.mp3
+*.mp4
+*.m4a
+#Downloaded files
+downloades/
