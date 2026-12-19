@@ -1,3 +1,6 @@
+
+<img width="1672" height="853" alt="Screenshot 2026-12-17 134016" src="https://github.com/user-attachments/assets/69697556-69ff-44b9-90bc-66eb1a07eefd" />
+
 # 🎥 AI Video Assistant | Multilingual Transcription, Meeting Intelligence & RAG
 
 An AI-powered application that transforms YouTube videos and audio/video recordings into structured meeting insights. Supports multilingual transcription, LLM-based summarization, automated action item extraction, and conversational question answering using Retrieval-Augmented Generation (RAG).
