@@ -1,6 +1,13 @@
 
 <img width="1672" height="853" alt="Screenshot 2026-12-17 134016" src="https://github.com/user-attachments/assets/69697556-69ff-44b9-90bc-66eb1a07eefd" />
 
+<img width="1506" height="713" alt="Screenshot 2026-12-17 135829" src="https://github.com/user-attachments/assets/60ef5883-ab3f-49be-895f-f14182f05193" />
+
+<img width="1396" height="787" alt="Screenshot 2026-12-17 140300" src="https://github.com/user-attachments/assets/c9ea0aa8-1bcf-41a7-a619-7c53f08b1f47" />
+
+<img width="1837" height="828" alt="Screenshot 2026-12-17 140333" src="https://github.com/user-attachments/assets/68e0bccf-af51-46c4-94e5-a17b960d78d4" />
+
+
 # 🎥 AI Video Assistant | Multilingual Transcription, Meeting Intelligence & RAG
 
 An AI-powered application that transforms YouTube videos and audio/video recordings into structured meeting insights. Supports multilingual transcription, LLM-based summarization, automated action item extraction, and conversational question answering using Retrieval-Augmented Generation (RAG).
